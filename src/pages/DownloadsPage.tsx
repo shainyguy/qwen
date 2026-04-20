@@ -1,6 +1,5 @@
 import { motion } from 'framer-motion';
 import { AnimatedSection } from '../components/AnimatedSection';
-import { SectionTitle } from '../components/SectionTitle';
 import { downloads } from '../config/content';
 
 export const DownloadsPage: React.FC = () => {

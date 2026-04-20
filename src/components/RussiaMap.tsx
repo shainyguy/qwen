@@ -25,7 +25,7 @@ export const RussiaMap: React.FC = () => {
         />
         
         {/* Partner markers */}
-        {partners.map((partner, index) => {
+        {partners.map((partner) => {
           // Normalize coordinates for display
           const x = ((partner.lng + 30) / 70) * 900 + 50;
           const y = ((70 - partner.lat) / 30) * 400 + 50;

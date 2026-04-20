@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { AnimatedSection } from '../components/AnimatedSection';
-import { SectionTitle } from '../components/SectionTitle';
 import { RussiaMap } from '../components/RussiaMap';
 import { partners } from '../config/partners';
 

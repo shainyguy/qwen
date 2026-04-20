@@ -5,14 +5,12 @@ interface ParallaxImageProps {
   src: string;
   alt: string;
   className?: string;
-  speed?: number;
 }
 
 export const ParallaxImage: React.FC<ParallaxImageProps> = ({ 
   src, 
   alt, 
-  className = '',
-  speed = 0.5 
+  className = ''
 }) => {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
